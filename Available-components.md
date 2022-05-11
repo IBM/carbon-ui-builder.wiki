@@ -12,7 +12,7 @@ Available components:
  - Combobox  
 
 
-upcoming components:
+Inprogress components:
  - code snippet
  - Icons
  - loading icon
