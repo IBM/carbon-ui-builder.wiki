@@ -17,3 +17,4 @@ Inprogress components:
  - Icons
  - loading icon
  - Radio  
+ - Toggle
