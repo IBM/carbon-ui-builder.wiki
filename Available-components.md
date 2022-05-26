@@ -1,7 +1,6 @@
 Available components:
  - Accordion  
- - Button
- - Context menu  
+ - Button 
  - Dropdown
  - Input  
  - Link  
@@ -14,6 +13,7 @@ Available components:
 
 Inprogress components:
  - code snippet
+ - Context menu 
  - Icons
  - loading icon
  - Radio  
