@@ -11,10 +11,12 @@ Available components:
  - Combobox  
 
 
-Inprogress components:
- - code snippet
+In progress components:
+ - Code snippet
  - Context menu 
  - Icons
  - loading icon
  - Radio  
  - Toggle
+ - Code editor
+ - Breadcrumbs
