@@ -9,6 +9,7 @@ Available components:
  - Tag  
  - Tiles
  - Combobox  
+ - Radio  
 
 
 In progress components:
@@ -16,7 +17,6 @@ In progress components:
  - Context menu 
  - Icons
  - loading icon
- - Radio  
  - Toggle
  - Code editor
  - Breadcrumbs
