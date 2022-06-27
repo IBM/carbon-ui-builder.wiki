@@ -10,13 +10,13 @@ Available components:
  - Tiles
  - Combobox  
  - Radio  
+ - Context menu 
+ - Icons
+ - loading icon
 
 
 In progress components:
  - Code snippet
- - Context menu 
- - Icons
- - loading icon
  - Toggle
  - Code editor
  - Breadcrumbs
