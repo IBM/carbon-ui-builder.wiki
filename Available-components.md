@@ -13,11 +13,12 @@ Available components:
  - Context menu 
  - Icons
  - loading icon
+- Code snippet
 
 
 In progress components:
- - Code snippet
+ 
  - Toggle
- - Code editor
+
  - Breadcrumbs
  - List
