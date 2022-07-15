@@ -15,11 +15,10 @@ Available components:
  - loading icon
  - Code snippet
  - Code editor
+ - Breadcrumbs
 
 
 In progress components:
  
  - Toggle
-
- - Breadcrumbs
  - List
