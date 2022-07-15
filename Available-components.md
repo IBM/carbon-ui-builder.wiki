@@ -1,4 +1,4 @@
-Available components:
+17 Available components:
  - Accordion  
  - Button 
  - Dropdown
@@ -22,3 +22,4 @@ In progress components:
  
  - Toggle
  - List
+ - Inline loading
