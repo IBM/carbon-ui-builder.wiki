@@ -23,3 +23,11 @@ In progress components:
  - Toggle
  - List
  - Inline loading
+ - Tabs
+ - Slider
+ - Icons
+ - Date picker
+ - Content Switcher
+ - Tooltip
+
+
